@@ -1,0 +1,21 @@
+# Environment variables / secrets
+.env
+
+# Virtual environments
+venv/
+ragvenv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector store / generated index
+faiss_index/
+
+# OS
+.DS_Store
+Thumbs.db
